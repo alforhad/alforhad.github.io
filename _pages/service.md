@@ -7,4 +7,4 @@ nav: true
 nav_order: 6
 ---
 
-**Program committee reviewer:** AISTATS 2027, WSDM 2027.
+**Program committee reviewer:** WSDM 2027, AISTATS 2027, CVPR 2027
